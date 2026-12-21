@@ -1,27 +1,27 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Mon, 21 Dec 2026 18:17:01 +0000
+Date: Mon, 21 Dec 2026 18:23:15 +0000
 Label: MOVED - see https://benoitc.github.io/erlang-dist/#changes
 Origin: erlang-dist
 Suite: stable
 MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
- 10f42e5ef4afeaa8d4a61562e2252c53               29 main/binary-amd64/Packages.gz
+ 8fdfc3684271243ff504f4649c4bcbda               29 main/binary-amd64/Packages.gz
  d41d8cd98f00b204e9800998ecf8427e                0 main/binary-arm64/Packages
- 10f42e5ef4afeaa8d4a61562e2252c53               29 main/binary-arm64/Packages.gz
+ 8fdfc3684271243ff504f4649c4bcbda               29 main/binary-arm64/Packages.gz
 SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
- afdd7bbbe935daa5cc36092de3f98279219f7be4               29 main/binary-amd64/Packages.gz
+ 25a10bae4cac25fc006ebf752de17abd099c95d1               29 main/binary-amd64/Packages.gz
  da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-arm64/Packages
- afdd7bbbe935daa5cc36092de3f98279219f7be4               29 main/binary-arm64/Packages.gz
+ 25a10bae4cac25fc006ebf752de17abd099c95d1               29 main/binary-arm64/Packages.gz
 SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
- 715334342714b9ce717158239b15b76df89e724b6728d7cd58b753e77f76b099               29 main/binary-amd64/Packages.gz
+ 00e6feed9b1e1f6a8c6a61333c289d170ebc572484d2a3e65f800635a5b431f7               29 main/binary-amd64/Packages.gz
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-arm64/Packages
- 715334342714b9ce717158239b15b76df89e724b6728d7cd58b753e77f76b099               29 main/binary-arm64/Packages.gz
+ 00e6feed9b1e1f6a8c6a61333c289d170ebc572484d2a3e65f800635a5b431f7               29 main/binary-arm64/Packages.gz
 SHA512:
  cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
- d89d0e990b217bfb87aa4147e4c985be6b55f439aebc01483f7bd7a75116bd9f540dd60c335e4beffe46019aa6ac72e12551060cf469cc5b7b63791b718e905f               29 main/binary-amd64/Packages.gz
+ d0ca8c775aba05c82b3d4a1bba85107e7ad164a8784b1d07aad69fcf57528630e1ff88648816fb23f0ec67374a99ba04e51de59f0ef807f067808bf5bdd2fc5c               29 main/binary-amd64/Packages.gz
  cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-arm64/Packages
- d89d0e990b217bfb87aa4147e4c985be6b55f439aebc01483f7bd7a75116bd9f540dd60c335e4beffe46019aa6ac72e12551060cf469cc5b7b63791b718e905f               29 main/binary-arm64/Packages.gz
+ d0ca8c775aba05c82b3d4a1bba85107e7ad164a8784b1d07aad69fcf57528630e1ff88648816fb23f0ec67374a99ba04e51de59f0ef807f067808bf5bdd2fc5c               29 main/binary-arm64/Packages.gz
